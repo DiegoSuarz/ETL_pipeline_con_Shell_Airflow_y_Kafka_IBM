@@ -1,0 +1,9 @@
+activar Airflow source ~/airflow/airflow_env/bin/actívate
+airflow scheduler
+airflow webserver --port 8089
+http://localhost:8089
+
+ airflow db init
+
+$AIRFLOW_HOME /home/dg_su/Airflow
+echo $AIRFLOW_HOME
